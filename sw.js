@@ -1,5 +1,5 @@
 // Bump VERSION whenever you change index.html.
-const VERSION = "batam-v3";
+const VERSION = "batam-v4";
 const SHELL = ["./", "index.html", "manifest.json", "icon.svg"];
 const LIVE = ["open.er-api.com", "api.frankfurter.app", "api.open-meteo.com"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
